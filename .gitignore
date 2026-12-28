@@ -14,3 +14,4 @@ ML/ML projects/bank risk analysis/bank risk analysis/data.csv/previous_applicati
 # Ignore large datasets by filename
 application_data.csv
 previous_application.csv*.exe 
+/MYSQL/dbeaver-ce-24.2.3-x86_64-setup.exe
